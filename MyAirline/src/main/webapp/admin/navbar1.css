@@ -1,0 +1,31 @@
+.navbar1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 50px ;
+ 	margin-top: 0px;
+ 	 margin-bottom: -40px;
+    background: white;
+   position: sticky;
+    top: 0;
+    z-index: 1000;
+
+}
+.vinsfly-logo1 {
+    height: 80px;
+    width: auto;
+    cursor: pointer;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+/* Hover effect */
+.vinsfly-logo1:hover {
+    transform: scale(1.06);
+    filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.25));
+}
+
+.navbar1 nav a {
+    margin: 0 20px;
+    text-decoration: none;
+    color: #8c1d55;
+    font-weight: bold;
+}

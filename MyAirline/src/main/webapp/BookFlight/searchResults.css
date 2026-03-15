@@ -1,0 +1,203 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ================= BODY ================= */
+
+
+/* Cyan overlay */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(224, 247, 250, 0.55);
+    z-index: -1;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #00bcd4;
+    padding: 12px 25px;
+}
+
+.logo img {
+    height: 50px;
+}
+
+.navbar nav a {
+    margin: 0 15px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.navbar nav a:hover {
+    color: #004d40;
+}
+
+/* ================= HERO ================= */
+.hero {
+    height: 320px;
+    background: url('/MyAirline/images/hero_flight.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-text {
+    background: rgba(0, 96, 100, 0.65);
+    padding: 25px 45px;
+    border-radius: 15px;
+    text-align: center;
+    color: #fff;
+}
+
+.hero-text h1 {
+    font-size: 38px;
+}
+
+.hero-text p {
+    margin-top: 8px;
+    font-size: 18px;
+}
+
+/* ================= RESULTS ================= */
+.results-container {
+    padding: 30px 20px;
+}
+
+.title {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #006064;
+}
+
+/* ================= FLIGHT CARD ================= */
+.flight-card {
+    display: flex;
+    width: 75%;
+    margin: 25px auto;
+    background: rgba(255,255,255,0.95);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.flight-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.35);
+}
+
+/* Image */
+.flight-img {
+    width: 35%;
+    overflow: hidden;
+}
+
+.flight-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.flight-card:hover img {
+    transform: scale(1.12);
+}
+
+/* Info */
+.flight-info {
+    width: 65%;
+    padding: 22px;
+}
+
+.flight-info h3 {
+    color: #006064;
+    margin-bottom: 6px;
+}
+
+.flight-info p {
+    margin: 6px 0;
+    font-size: 14px;
+}
+
+.price {
+    margin-top: 8px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #00796b;
+}
+
+/* ================= BUTTON ================= */
+.btn-book {
+    margin-top: 12px;
+    background: linear-gradient(45deg, #00bcd4, #0097a7);
+    color: #fff;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.btn-book:hover {
+    transform: scale(1.08);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+/* ================= MESSAGE ================= */
+.no-flight {
+    text-align: center;
+    font-size: 18px;
+    color: #c62828;
+}
+
+/* Login message style */
+.login-msg {
+    color: #c0392b;          /* लाल रंग, error/warning type */
+    font-weight: bold;        /* bold text */
+    margin-top: 10px;         /* थोडा spacing वरून */
+    font-size: 16px;          /* size adjust */
+}
+
+.login-msg a {
+    color: #2980b9;           /* link color */
+    text-decoration: underline; /* underline link */
+    font-weight: normal;
+}
+
+.login-msg a:hover {
+    color: #1c5980;           /* hover color change */
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width: 768px){
+    .flight-card {
+        flex-direction: column;
+        width: 95%;
+    }
+
+    .flight-img {
+        width: 100%;
+        height: 220px;
+    }
+
+    .flight-info {
+        width: 100%;
+    }
+
+    .hero-text h1 {
+        font-size: 28px;
+    }
+}

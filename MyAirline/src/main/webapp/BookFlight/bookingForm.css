@@ -1,0 +1,287 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+}
+
+/* ================= CONTAINER ================= */
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 35px 40px;
+    border-radius: 14px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+    transition: 0.4s ease;
+}
+
+.container:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 45px rgba(0,0,0,0.15);
+}
+
+/* ================= HEADINGS ================= */
+h2 {
+    text-align: center;
+    color: #1e293b;
+    margin-bottom: 35px;
+    font-weight: 700;
+}
+
+h3 {
+    margin-top: 40px;
+    margin-bottom: 15px;
+    color: #0f172a;
+    font-size: 18px;
+    border-left: 5px solid #2563eb;
+    padding-left: 12px;
+    position: relative;
+    overflow: hidden;
+}
+
+h3::after {
+    content: "";
+    position: absolute;
+    left: -100%;
+    bottom: 0;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(90deg, #2563eb, #38bdf8);
+    transition: 0.5s ease;
+}
+
+h3:hover::after {
+    left: 0;
+}
+
+/* ================= FORM GRID ================= */
+.row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.input-group {
+	margin-top:10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.input-group.full {
+    margin-top: 20px;
+}
+
+/* ================= LABELS ================= */
+label {
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 6px;
+    color: #334155;
+}
+
+/* ================= INPUTS ================= */
+input,
+select,
+textarea {
+    padding: 10px 12px;
+    font-size: 14px;
+    border-radius: 6px;
+    border: 1px solid #cbd5e1;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+input:hover,
+select:hover,
+textarea:hover {
+    border-color: #2563eb;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 2px rgba(37,99,235,0.15);
+}
+
+/* ================= DECORATIVE IMAGE ================= */
+.decorative-img {
+    text-align: center;
+    margin: 45px 0;
+}
+
+.decorative-img img {
+    width: 90px;
+    opacity: 0.75;
+    transition: transform 0.6s ease, opacity 0.6s ease;
+}
+
+.decorative-img img:hover {
+    transform: scale(1.2) rotate(5deg);
+    opacity: 1;
+}
+
+/* ================= TABLE ================= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table th {
+    background: #2563eb;
+    color: white;
+    padding: 12px;
+    font-size: 14px;
+}
+
+table td {
+    border: 1px solid #e5e7eb;
+    padding: 8px;
+}
+
+table tr:hover td {
+    background: #f1f5ff;
+    transition: 0.3s;
+}
+
+table input {
+    width: 100%;
+    padding: 8px;
+    font-size: 13px;
+}
+
+/* ================= BUTTON ================= */
+.btn {
+    display: block;
+    margin: 45px auto 0;
+    padding: 14px 38px;
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(37,99,235,0.4);
+}
+
+/* Ripple Effect */
+.btn::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 0;
+    background: rgba(255,255,255,0.4);
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    transition: 0.6s ease;
+}
+
+.btn:hover::after {
+    width: 300px;
+    height: 300px;
+}
+
+/* ================= FLOATING BACKGROUND PLANE ================= */
+body::after {
+    content: "";
+    position: fixed;
+    bottom: 40px;
+    right: 40px;
+    width: 120px;
+    height: 120px;
+    background: url('/MyAirline/images/airplane-bg.png') no-repeat center;
+    background-size: contain;
+    opacity: 0.15;
+    animation: floatPlane 6s ease-in-out infinite;
+    pointer-events: none;
+}
+
+/* ================= SECTION IMAGE BASE ================= */
+.section-img {
+    width: 100%;
+    margin: -16px 0 -1px;
+    display: flex;
+    align-items: center;
+}
+
+.section-img img {
+    width: 100px;
+    opacity: 0.85;
+    transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+/* ================= ALIGNMENTS ================= */
+.section-img.left {
+    justify-content: flex-start;
+}
+
+.section-img.center {
+    justify-content: center;
+}
+
+.section-img.right {
+    justify-content: flex-end;
+}
+
+/* ================= HOVER EFFECT ================= */
+.section-img img:hover {
+    transform: scale(1.15) rotate(4deg);
+    opacity: 1;
+}
+
+/* ================= SUBTLE DIVIDER LINE ================= */
+.section-img::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #c7d2fe, transparent);
+    margin-left: 15px;
+}
+
+
+.section-img img {
+    animation: floatIcon 5s ease-in-out infinite;
+}
+
+@keyframes floatIcon {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+    100% { transform: translateY(0); }
+}
+
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .container {
+        padding: 25px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    h3 {
+        font-size: 16px;
+    }
+}

@@ -1,0 +1,79 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 0 20px;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 55px;
+    color: #333;
+}
+
+.table-container {
+    max-width: 1200px;
+    margin: 40px 260px;
+    margin-right :10px;;
+    overflow-x: auto;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    padding: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 800px;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #007BFF;
+    color: #fff;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tr:hover {
+    background-color: #e0f0ff;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+td {
+    color: #555;
+}
+
+/* Status badges */
+.badge {
+    padding: 5px 10px;
+    border-radius: 5px;
+    color: #fff;
+    font-weight: 500;
+}
+
+.confirmed {
+    background-color: #28a745;
+}
+
+.pending {
+    background-color: #ffc107;
+    color: #333;
+}
+
+@media (max-width: 768px) {
+    table, th, td {
+        font-size: 14px;
+    }
+}

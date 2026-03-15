@@ -1,0 +1,105 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+}
+
+/* NAVBAR */
+.navbar {
+    position: sticky;
+    top: 0;
+    background: white;
+    padding: 15px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.navbar nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #8c1d55;
+    font-weight: bold;
+}
+
+.navbar nav a.active {
+    border-bottom: 3px solid #8c1d55;
+    padding-bottom: 5px;
+}
+
+.btn {
+    background: #8c1d55;
+    color: white;
+    padding: 8px 16px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(to right, #8c1d55, #c0397a);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+/* CONTAINER */
+.container {
+    width: 80%;
+    margin: 40px auto;
+}
+
+.container h2 {
+    color: #333;
+}
+
+/* FLIGHT CARD */
+.flight-card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.flight-card.completed {
+    opacity: 0.85;
+}
+
+.status.confirmed {
+    color: green;
+    font-weight: bold;
+}
+
+.status.completed {
+    color: gray;
+    font-weight: bold;
+}
+
+/* BUTTONS */
+.actions button {
+    background: #8c1d55;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.actions .cancel {
+    background: #d63031;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: #aaa;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}

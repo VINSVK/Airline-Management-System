@@ -1,0 +1,103 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+/* Background */
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+}
+
+/* Main Card */
+
+.success-container{
+width:420px;
+background:white;
+padding:40px 30px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 15px 40px rgba(0,0,0,0.25);
+animation:fadeIn 0.8s ease;
+}
+
+/* Heading */
+
+.success-container h2{
+color:#2c5364;
+font-size:26px;
+margin-bottom:25px;
+}
+
+/* Labels */
+
+.success-container p{
+font-size:16px;
+color:#555;
+margin-top:10px;
+}
+
+/* Booking ID */
+
+.success-container h1{
+font-size:36px;
+color:#1a73e8;
+margin-top:5px;
+}
+
+/* PNR */
+
+.success-container h2:nth-of-type(2){
+color:#27ae60;
+font-size:28px;
+letter-spacing:2px;
+margin-top:5px;
+}
+
+/* Status */
+
+.success-container b{
+color:#333;
+}
+
+/* Button */
+
+.success-container a{
+display:inline-block;
+margin-top:30px;
+padding:12px 30px;
+background:linear-gradient(45deg,#1a73e8,#00c6ff);
+color:white;
+text-decoration:none;
+font-weight:500;
+border-radius:25px;
+transition:0.3s;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.success-container a:hover{
+transform:translateY(-3px);
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* Animation */
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}

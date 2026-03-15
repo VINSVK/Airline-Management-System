@@ -1,0 +1,180 @@
+:root {
+    --primary: #8c1d55;
+    --primary-light: #b83280;
+    --primary-soft: rgba(140, 29, 85, 0.15);
+}
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f7f7f9;
+    color: #222;
+}
+
+/* ================= NAVBAR ================= */
+.fs-navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 60px;
+    background: white;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.fs-logo-img {
+    height: 85px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.fs-logo-img:hover {
+    transform: scale(1.05);
+}
+
+.fs-nav a {
+    margin: 0 20px;
+    text-decoration: none;
+    font-weight: bold;
+    color: var(--primary);
+    position: relative;
+}
+
+.fs-nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background: var(--primary);
+    transition: width 0.3s ease;
+}
+
+.fs-nav a:hover::after {
+    width: 100%;
+}
+
+/* ================= MAIN CARD ================= */
+.fs-main {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 18px 40px rgba(0,0,0,0.12);
+}
+
+.fs-title {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 30px;
+    color: var(--primary);
+}
+
+/* ================= FORM ================= */
+.fs-form {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    align-items: flex-end;
+    flex-wrap: wrap;
+}
+
+.fs-input-box {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 240px;
+}
+
+.fs-input-box label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #555;
+}
+
+.fs-input-box input {
+    padding: 11px 12px;
+    border-radius: 10px;
+    border: 1.5px solid #ddd;
+    outline: none;
+    font-size: 14px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.fs-input-box input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px var(--primary-soft);
+}
+
+/* ================= BUTTON ================= */
+.fs-search-btn {
+    background: linear-gradient(135deg, var(--primary), var(--primary-light));
+    color: white;
+    border: none;
+    padding: 13px 28px;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.fs-search-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(140,29,85,0.45);
+}
+
+/* ================= RESULT ================= */
+.fs-result {
+    margin-top: 35px;
+    padding: 18px;
+    border-radius: 12px;
+    text-align: center;
+    background: #fbeaf1;
+    color: var(--primary);
+    font-size: 17px;
+    font-weight: 600;
+}
+
+/* ================= ICON SIZE ================= */
+.fa-solid,
+.fa-regular,
+.fa-brands {
+    font-size: 22px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .fs-navbar {
+        padding: 14px 25px;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .fs-nav {
+        width: 100%;
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    .fs-main {
+        margin: 30px 15px;
+        padding: 25px;
+    }
+
+    .fs-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .fs-search-btn {
+        width: 100%;
+    }
+}

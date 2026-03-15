@@ -1,0 +1,251 @@
+/* ================= COMMON ================= */
+body{
+    background:#f4f6f9;
+    font-family:"Segoe UI",sans-serif;
+}
+
+.main{
+    margin-left:230px;
+    padding:30px;
+}
+
+h1,h2{
+    margin-bottom:15px;
+}
+
+/* ================= PAGE HEADER ================= */
+.page-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#fff;
+    padding:18px 22px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* ================= FORMS ================= */
+form{
+    background:#fff;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 6px 12px rgba(0,0,0,0.08);
+    max-width:520px;
+}
+
+.form-title{
+    font-size:26px;
+    margin-bottom:15px;
+    color:#1e293b;
+}
+
+.form-note{
+    color:#777;
+    margin-bottom:20px;
+}
+
+.form-row{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    padding:10px 0;
+    gap:15px;
+}
+
+.form-row label{
+    font-weight:600;
+    color:#334155;
+}
+
+.form-row input,
+.form-row select{
+    width:100%;
+    padding:10px;
+    border-radius:6px;
+    border:1px solid #ccc;
+    outline:none;
+    transition:0.3s;
+}
+
+.form-row input:focus,
+.form-row select:focus{
+    border-color:#2563eb;
+    box-shadow:0 0 0 2px rgba(37,99,235,0.15);
+}
+
+.form-actions{
+    margin-top:20px;
+    display:flex;
+    gap:15px;
+}
+
+button[type="submit"]{
+    background:#2563eb;
+    color:#fff;
+    padding:12px 0;
+    border:none;
+    border-radius:8px;
+    font-weight:600;
+    cursor:pointer;
+    width:100%;
+    transition:0.3s;
+}
+
+button[type="submit"]:hover{
+    background:#1d4ed8;
+}
+
+/* ================= BUTTONS ================= */
+
+
+.btn-edit {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+
+    padding: 8px 14px;
+    font-size: 13px;
+    font-weight: 600;
+
+    color: #fff;
+    text-decoration: none;
+
+    background:  #8c1d55;
+    border-radius: 20px;
+
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.35);
+    transition: all 0.3s ease;
+}
+
+.btn-edit i {
+    font-size: 13px;
+}
+
+/* Hover effect */
+.btn-edit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(118, 75, 162, 0.45);
+    background:  #a83268;
+}
+
+/* Click effect */
+.btn-edit:active {
+    transform: scale(0.95);
+}
+
+
+
+
+
+.btn-add{
+    background:linear-gradient(90deg,#b01757,#e91e63);
+    color:#fff;
+    padding:8px 16px;
+    border:none;
+    border-radius:6px;
+    text-decoration:none;
+    font-weight:600;
+}
+
+.btn-dark{
+    background:#222;
+    color:#fff;
+    padding:6px 12px;
+    border:none;
+    border-radius:5px;
+    text-decoration:none;
+}
+
+.btn-delete{
+    background:#dc3545;
+    color:#fff;
+    padding:6px 12px;
+    border:none;
+    border-radius:5px;
+    text-decoration:none;
+}
+
+/* ================= STATUS ================= */
+.status-running{
+    background:#ffc107;
+    color:#000;
+    padding:6px 14px;
+    border-radius:20px;
+    font-weight:600;
+}
+
+.status-arrived{
+    background:#198754;
+    color:#fff;
+    padding:6px 14px;
+    border-radius:20px;
+    font-weight:600;
+}
+
+/* ================= TABLE ================= */
+.table-container{
+    background:#fff;
+    padding:15px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.08);
+    overflow-x:auto;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th,td{
+    padding:12px;
+    border-bottom:1px solid #eee;
+    text-align:center;
+}
+
+th{
+    background:#f6f6f6;
+}
+
+/* ================= SEARCH ================= */
+.search-box,
+.search-bar{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin:20px 0;
+}
+
+.search-box input,
+.search-bar input{
+    padding:8px 12px;
+    border-radius:5px;
+    border:1px solid #ccc;
+}
+
+.search-box button,
+.search-bar button{
+    background:#1a73e8;
+    color:#fff;
+    border:none;
+    padding:8px 14px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.hint{
+    font-size:13px;
+    color:#777;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width:768px){
+    .main{
+        margin-left:0;
+        padding:20px;
+    }
+    .form-row{
+        grid-template-columns:1fr;
+    }
+    button[type="submit"]{
+        width:100%;
+    }
+}

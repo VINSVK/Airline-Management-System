@@ -1,0 +1,163 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    background-image: linear-gradient(
+        rgba(0,0,0,0.25),
+        rgba(0,0,0,0.25)
+    ),
+    url("images/flying.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* ================= REGISTER CARD ================= */
+
+.register-container {
+    width: 520px;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(10px);
+    padding: 35px 30px;
+    border-radius: 22px;
+    box-shadow:
+        0 20px 40px rgba(0,0,0,0.25),
+        inset 0 1px 0 rgba(255,255,255,0.6);
+    text-align: center;
+    animation: fadeSlide 0.7s ease;
+}
+
+/* Animation */
+@keyframes fadeSlide {
+    from {
+        opacity: 0;
+        transform: translateY(30px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* ================= ICON ================= */
+
+.top-icon img {
+    width: 95px;
+    height: 95px;
+    border-radius: 50%;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    padding: 12px;
+    margin-bottom: 15px;
+    box-shadow: 0 10px 25px rgba(79, 172, 254, 0.6);
+}
+
+/* ================= FORM GRID ================= */
+
+.grid-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-top: 25px;
+}
+
+/* ================= INPUTS ================= */
+
+.grid-form input,
+.grid-form textarea {
+    padding: 12px 14px;
+    font-size: 14px;
+    width: 100%;
+    border-radius: 14px;
+    border: 1px solid #ddd;
+    outline: none;
+
+    background: rgba(255,255,255,0.85);
+    transition: all 0.3s ease;
+}
+
+/* Hover */
+.grid-form input:hover,
+.grid-form textarea:hover {
+    border-color: #4facfe;
+}
+
+/* Focus */
+.grid-form input:focus,
+.grid-form textarea:focus {
+    border-color: #4facfe;
+    box-shadow:
+        0 0 0 2px rgba(79,172,254,0.25),
+        0 8px 20px rgba(79,172,254,0.35);
+    transform: translateY(-2px);
+}
+
+/* Textarea */
+.grid-form textarea {
+    grid-column: span 2;
+    resize: none;
+    height: 90px;
+}
+
+/* Placeholder */
+.grid-form input::placeholder,
+.grid-form textarea::placeholder {
+    color: #aaa;
+}
+
+/* ================= BUTTON ================= */
+
+.grid-form button {
+    grid-column: span 2;
+    padding: 14px;
+    margin-top: 10px;
+
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    color: white;
+    border: none;
+    border-radius: 30px;
+
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+
+    cursor: pointer;
+    transition: all 0.35s ease;
+    box-shadow: 0 10px 25px rgba(79, 172, 254, 0.55);
+}
+
+/* Hover */
+.grid-form button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 35px rgba(79, 172, 254, 0.75);
+}
+
+/* Active */
+.grid-form button:active {
+    transform: translateY(0);
+    box-shadow: 0 6px 15px rgba(79, 172, 254, 0.45);
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 600px) {
+    .register-container {
+        width: 92%;
+        padding: 30px 20px;
+    }
+
+    .grid-form {
+        grid-template-columns: 1fr;
+    }
+
+    .grid-form textarea,
+    .grid-form button {
+        grid-column: span 1;
+    }
+}

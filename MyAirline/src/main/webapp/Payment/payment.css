@@ -1,0 +1,215 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0a1c2e, #033d5f);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Wrapper */
+.payment-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+/* Card */
+.payment-card {
+    background: #ffffff;
+    width: 420px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+.payment-card h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #0a1c2e;
+}
+
+/* Summary Box */
+.summary-box {
+    background: #f4f7fa;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.summary-box p {
+    margin: 6px 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.summary-box span {
+    font-weight: 500;
+}
+
+.summary-box h3 {
+    text-align: center;
+    color: #0a1c2e;
+}
+
+/* Payment Methods */
+.method-section {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.method-section label {
+    font-size: 14px;
+}
+
+/* Input */
+.input-field input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-bottom: 15px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.input-field input:focus {
+    border-color: #033d5f;
+    outline: none;
+    box-shadow: 0 0 5px rgba(3,61,95,0.3);
+}
+
+/* Button */
+.pay-btn {
+    width: 100%;
+    padding: 12px;
+    background: #0a1c2e;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.pay-btn:hover {
+    background: #033d5f;
+    transform: translateY(-2px);
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0a1c2e, #033d5f);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Wrapper */
+.payment-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+/* Card */
+.payment-card {
+    background: #ffffff;
+    width: 420px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+.payment-card h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #0a1c2e;
+}
+
+/* Summary Box */
+.summary-box {
+    background: #f4f7fa;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.summary-box p {
+    margin: 6px 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.summary-box span {
+    font-weight: 500;
+}
+
+.summary-box h3 {
+    text-align: center;
+    color: #0a1c2e;
+}
+
+/* Payment Methods */
+.method-section {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.method-section label {
+    font-size: 14px;
+}
+
+/* Input */
+.input-field input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-bottom: 15px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.input-field input:focus {
+    border-color: #033d5f;
+    outline: none;
+    box-shadow: 0 0 5px rgba(3,61,95,0.3);
+}
+
+/* Button */
+.pay-btn {
+    width: 100%;
+    padding: 12px;
+    background: #0a1c2e;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.pay-btn:hover {
+    background: #033d5f;
+    transform: translateY(-2px);
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
